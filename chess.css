@@ -1,0 +1,35 @@
+body{
+    margin:0;
+   height:100vh;
+    background-color: rgb(48, 52, 51);
+      display: flex;
+      justify-self: center;
+     align-items:center; 
+     background-image: url(c5.jpg);
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+}
+.ch1{
+    
+    height: 320px;
+    width:320px;
+    /* border: 2px solid black; */
+   
+    background: repeating-linear-gradient(
+        white 0,
+        white 40px,
+        black 40px,
+        black 80px
+    ),
+    repeating-linear-gradient( 
+        to right,
+        black 0,
+        black 40px,
+        white 40px,
+        white 80px
+
+    );
+    background-blend-mode:exclusion;
+   
+}
